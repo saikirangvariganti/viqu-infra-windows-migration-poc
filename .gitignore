@@ -1,0 +1,54 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+*.tfplan
+*.tfvars
+!example.tfvars
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+.env
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.log
+
+# Migration Reports & Sensitive Data
+C:/migration_reports/
+migration_reports/
+*.csv
+*.json
+!resume_data.json
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Windows
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Credentials
+*.pem
+*.key
+*.pfx
+*.p12
+secrets/
+credentials/
